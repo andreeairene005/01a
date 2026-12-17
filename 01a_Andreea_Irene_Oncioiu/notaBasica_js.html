@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 3 - Nota básica</title>
+</head>
+<body>
+    <h1>Ejercicio 3: ¿Aprobado o suspendido?</h1>
+
+    <script>
+        // Pedimos la nota al usuario y la pasamos a número
+        let nota = parseFloat(prompt("Introduce la nota del examen (0 - 10)"));
+
+        if (isNaN(nota) || nota < 0 || nota > 10) {
+            alert("La nota introducida no es válida");
+        } else if (nota >= 5) {
+            alert("Con un " + nota + " el examen está APROBADO");
+        } else {
+            alert("Con un " + nota + " el examen está SUSPENDIDO");
+        }
+    </script>
+</body>
+</html>

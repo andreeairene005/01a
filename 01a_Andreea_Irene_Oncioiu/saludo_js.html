@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1 - Saludo</title>
+    <script>
+        // Código JavaScript embebido: saluda por el nombre
+        alert("¡Hola, Andreea! Bienvenida a JavaScript");
+    </script>
+</head>
+<body>
+    <h1>Ejercicio 1: Saludo con JavaScript</h1>
+    <p>Al cargar la página aparece un mensaje de saludo.</p>
+    <p>En el segundo bloque <code>script</code> hay un error de sintaxis a propósito
+       (falta cerrar el paréntesis). Abre la consola del navegador con <b>F12</b>
+       para ver el error que muestra.</p>
+
+    <noscript>
+        <p>Tienes JavaScript desactivado. Deberás activarlo para poder utilizar la página correctamente.</p>
+    </noscript>
+
+    <script>
+        // ERROR A PROPÓSITO: no se cierra el paréntesis del alert
+        // La consola muestra: Uncaught SyntaxError: missing ) after argument list
+        alert("Este mensaje no se mostrará";
+    </script>
+</body>
+</html>

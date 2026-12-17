@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4 - Nota nominal</title>
+</head>
+<body>
+    <h1>Ejercicio 4: Nota nominal del examen</h1>
+
+    <script>
+        let nota = parseFloat(prompt("Introduce la nota del examen (0 - 10)"));
+
+        // Comprobamos de menor a mayor con if..else if..else
+        if (isNaN(nota) || nota < 0 || nota > 10) {
+            alert("La nota introducida no es válida");
+        } else if (nota < 5) {
+            alert("Nota " + nota + ": SUSPENSO");
+        } else if (nota < 6) {
+            alert("Nota " + nota + ": APROBADO");
+        } else if (nota < 7) {
+            alert("Nota " + nota + ": BIEN");
+        } else if (nota < 9) {
+            alert("Nota " + nota + ": NOTABLE");
+        } else {
+            alert("Nota " + nota + ": SOBRESALIENTE");
+        }
+    </script>
+</body>
+</html>

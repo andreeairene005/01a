@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 5 - Repeticiones</title>
+</head>
+<body>
+    <h1>Ejercicio 5: Contar del primer número al segundo</h1>
+
+    <script>
+        let inicio = parseInt(prompt("Escribe el primer número"));
+        let fin = parseInt(prompt("Escribe el segundo número"));
+
+        if (isNaN(inicio) || isNaN(fin)) {
+            alert("Debes escribir dos números enteros");
+        } else if (inicio <= fin) {
+            // El primero es menor (o igual): contamos hacia arriba
+            for (let i = inicio; i <= fin; i++) {
+                alert(i);
+            }
+        } else {
+            // El primero es mayor: contamos hacia abajo
+            for (let i = inicio; i >= fin; i--) {
+                alert(i);
+            }
+        }
+    </script>
+</body>
+</html>
